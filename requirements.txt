@@ -1,0 +1,12 @@
+streamlit
+sounddevice
+webrtcvad
+speechbrain
+torch 
+torchaudio 
+openai-whisper 
+groq 
+numpy 
+scipy
+librosa 
+soundfile
