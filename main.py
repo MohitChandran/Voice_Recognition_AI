@@ -66,7 +66,7 @@ except ImportError:
         SpeakerRecognition = None
 
 # Configuration
-GROQ_API_KEY = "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"  # Replace with your actual Groq API key
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 GROQ_MODEL = "llama3-8b-8192"
 SAMPLE_RATE = 16000
 FRAME_DURATION_MS = 30  
